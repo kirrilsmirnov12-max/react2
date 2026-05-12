@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background: var(--page-bg, #f4f6f8);
+  color: var(--page-text, #1f2933);
+  min-height: 100vh;
+}
+
+.main {
+  padding: 40px 32px;
+}
+
+.main h1 {
+  margin: 0 0 12px;
+}
+
+.main p {
+  margin: 0;
+}
+
+[data-theme='dark'] {
+  --page-bg: #111827;
+  --page-text: #f5f7fa;
+}
+
+[data-theme='light'] {
+  --page-bg: #f4f6f8;
+  --page-text: #1f2933;
+}
